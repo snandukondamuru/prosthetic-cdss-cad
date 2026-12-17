@@ -153,6 +153,7 @@ def _raw_anthropometry(sources: list[tuple[pd.DataFrame, str]]) -> list[dict]:
             values = [weight, *measurements_cm.values()]
             if any(not np.isfinite(value) for value in values):
                 continue
+            weight = weight / 10.0 if weight > 300 else weight
             if not 30 <= weight <= 300 or not 100 <= measurements_cm["stature_cm"] <= 230:
                 continue
             records.append({

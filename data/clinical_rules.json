@@ -1,0 +1,106 @@
+{
+  "k_levels": {
+    "K0": {
+      "label": "No potential to ambulate safely with or without assistance",
+      "functional_criteria": "No current or expected ability/potential to use a prosthesis for ambulation safely.",
+      "prescription_consideration": "No prosthesis for ambulation under this functional classification."
+    },
+    "K1": {
+      "label": "Household ambulator",
+      "functional_criteria": "Transfers or ambulation on level surfaces at fixed cadence; limited to household distances.",
+      "prescription_consideration": "SACH or single-axis foot; constant-friction or locking knee when indicated."
+    },
+    "K2": {
+      "label": "Limited community ambulator",
+      "functional_criteria": "Potential to traverse low-level environmental barriers such as curbs, stairs, or uneven surfaces.",
+      "prescription_consideration": "Flexible-keel or multiaxial foot; stance-control knee when indicated."
+    },
+    "K3": {
+      "label": "Community ambulator with variable cadence",
+      "functional_criteria": "Community ambulation with variable cadence and ability to traverse most environmental barriers.",
+      "prescription_consideration": "Dynamic-response / energy-storing carbon-fiber foot; fluid, pneumatic, or microprocessor knee when indicated."
+    },
+    "K4": {
+      "label": "High-impact or athletic ambulator",
+      "functional_criteria": "Prosthetic demands beyond basic ambulation, including high-impact, athletic, or exceptional activity.",
+      "prescription_consideration": "High-activity energy-storing foot and high-impact knee components when indicated."
+    }
+  },
+  "ambulatory_goal_to_k_level": {
+    "No safe ambulation": "K0",
+    "Household": "K1",
+    "Limited community": "K2",
+    "Community": "K3",
+    "High activity": "K4"
+  },
+  "component_rules": {
+    "K0": {
+      "foot": "No prosthetic foot recommendation for ambulation",
+      "knee": "No prosthetic knee recommendation for ambulation",
+      "suspension": "Not applicable",
+      "liner": "Not applicable"
+    },
+    "K1": {
+      "foot": "SACH or single-axis foot",
+      "knee": "Constant-friction or locking knee when indicated",
+      "suspension": "Clinician-selected suspension based on fit, skin condition, and donning ability",
+      "liner": "Clinician-selected liner/interface; assess skin and residual-limb tolerance"
+    },
+    "K2": {
+      "foot": "Flexible-keel or multiaxial foot",
+      "knee": "Stance-control knee when indicated",
+      "suspension": "Clinician-selected suspension based on fit, skin condition, and donning ability",
+      "liner": "Clinician-selected liner/interface; assess skin and residual-limb tolerance"
+    },
+    "K3": {
+      "foot": "Dynamic-response / energy-storing carbon-fiber foot",
+      "knee": "Fluid, pneumatic, or microprocessor knee when indicated",
+      "suspension": "Clinician-selected suspension based on fit, skin condition, and donning ability",
+      "liner": "Clinician-selected liner/interface; assess skin and residual-limb tolerance"
+    },
+    "K4": {
+      "foot": "High-activity energy-storing foot",
+      "knee": "High-impact knee component when indicated",
+      "suspension": "Clinician-selected suspension based on fit, skin condition, and donning ability",
+      "liner": "Clinician-selected liner/interface; assess skin and residual-limb tolerance"
+    }
+  },
+  "comorbidity_penalties": {
+    "Diabetes": 0.08,
+    "Neuropathy": 0.08,
+    "Cardiac disease": 0.10,
+    "Pulmonary disease": 0.10,
+    "Visual impairment": 0.10,
+    "Poor wound healing": 0.12,
+    "Prior contralateral amputation": 0.10,
+    "Impaired hand dexterity": 0.05
+  },
+  "comorbidity_adjustments": {
+    "skin_risk_flags": ["Diabetes", "Neuropathy", "Poor wound healing"],
+    "skin_risk_suspension": "Do not infer pin-lock or elevated-vacuum suitability from diagnosis alone; select suspension only after clinician assessment of skin integrity, perfusion, fit, and patient tolerance.",
+    "skin_risk_liner": "Clinician-selected pressure-distributing interface; include a skin-monitoring plan and reassess fit/tolerance.",
+    "dexterity_flag": "Impaired hand dexterity",
+    "dexterity_suspension": "Consider a donning/doffing strategy requiring less hand dexterity (for example, sleeve-assisted or other suitable suspension) only when skin condition, fit, and clinician assessment support it.",
+    "dexterity_liner": "Consider an interface and donning aid compatible with the person's hand function; assess whether independent or caregiver-assisted donning is needed.",
+    "rationale": {
+      "Diabetes": "Diabetes is a reason for individualized skin, perfusion, and fit review; it does not independently establish a suspension prescription.",
+      "Neuropathy": "Reduced sensation can make skin monitoring and pressure assessment particularly important; suspension and liner choice require clinician review.",
+      "Poor wound healing": "Wound-healing history requires review of residual-limb condition and tolerance before selecting a liner or suspension.",
+      "Impaired hand dexterity": "Donning and doffing demands may affect suspension usability; consider an easier-to-manage option when clinically suitable."
+    }
+  },
+  "source_citations": {
+    "cms_lcd": {
+      "title": "CMS Local Coverage Determination L33787: Lower Limb Prostheses",
+      "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33787",
+      "policy_article": "CMS Policy Article A52496",
+      "policy_article_url": "https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=52496"
+    },
+    "va_dod_cpg": {
+      "title": "VA/DoD Clinical Practice Guideline for Rehabilitation of Individuals with Lower Limb Amputation (2025)",
+      "url": "https://www.healthquality.va.gov/guidelines/Rehab/amp/"
+    },
+    "interpretation_note": "These entries are an educational summary of functional level descriptions and component considerations, not a coverage determination or a patient-specific prescription. Confirm current effective policy language and local Medicare Administrative Contractor requirements."
+  },
+  "training_data_notice": "Training labels are generated from the ambulatory-goal rule mapping and are not observed clinical outcomes. The Random Forest is a demonstration model, not clinically validated."
+}
